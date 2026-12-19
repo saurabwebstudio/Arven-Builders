@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en-IN">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Arven Builders — Private residences across India</title>
+    <meta name="description"
+        content="Explore Arven’s portfolio of luxury homes in Alibaug, Goa and Kasauli. Discover our approach to design and construction and prepare your project brief.">
+    <meta name="theme-color" content="#17251e">
+    <link rel="icon" href="assets/mark.svg">
+    <link rel="preload" as="image" href="assets/home0.webp">
+    <link rel="preload" as="font" type="font/ttf" href="assets/display.ttf" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="app.js"></script>
+</head>
+
+<body>
+    <svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg">
+        <symbol id="play" viewBox="0 0 24 24">
+            <path d="M6 4q0-2 2-1l13 8q1.5 1 0 2L8 21q-2 1-2-1Z" fill="currentColor" stroke="none" />
+        </symbol>
+        <symbol id="pause" viewBox="0 0 24 24">
+            <path d="M8 5v14M16 5v14" stroke-width="3" />
+        </symbol>
+        <symbol id="pin" viewBox="0 0 24 24">
+            <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+            <circle cx="12" cy="10" r="2.7" />
+        </symbol>
+        <symbol id="x" viewBox="0 0 24 24">
+            <path d="m5 5 14 14M19 5 5 19" />
+        </symbol>
+        <symbol id="chev" viewBox="0 0 24 24">
+            <path d="m9 5 7 7-7 7" />
+        </symbol>
+    </svg>
+    <a class="skip" href="#projects">Skip to projects</a>
+    <header>
+        <a href="#home" class="brand" aria-label="Arven Builders home"><img src="assets/mark.svg"
+                alt=""><span>ARVEN<small>BUILDERS</small></span></a>
+        <nav id="nav" aria-label="Main"><a href="#home" aria-current="location">Home</a><a
+                href="#projects">Projects</a><a href="#studio">About Us</a><a href="#process">Our Process</a></nav>
+        <button class="outline" data-enquire>Enquire Now</button>
+        <button class="menu" aria-label="Open navigation" aria-controls="nav"
+            aria-expanded="false"><span></span><span></span></button>
+    </header>
+    <main>
+        <section class="hero" id="home" aria-label="Featured homes" aria-roledescription="carousel">
+            <div class="scenes">
+                <img class="current" src="assets/home0.webp"
+                    alt="A glass and travertine villa above an infinity pool in Alibaug at sunset" fetchpriority="high">
+                <img src="assets/home1.webp" alt="Terracotta screens and a palm garden around a Goan courtyard"
+                    aria-hidden="true">
+                <img src="assets/home2.webp" alt="A stone chalet set high among the pines in Kasauli"
+                    aria-hidden="true">
+            </div>
+            <div class="intro">
+                <h1>Homes beyond<br>the ordinary.</h1>
+                <p>We design and build luxury villas and private residences across India.</p>
+                <div class="actions"><a class="solid" href="#projects">Explore Projects</a><button class="watch"><span
+                            class="round"><svg>
+                                <use href="#play" />
+                            </svg></span>Play Showreel</button></div>
+            </div>
+            <div class="hero-bottom">
+                <div class="transport">
+                    <button class="round prev" aria-label="Previous project"><svg>
+                            <use href="#chev" />
+                        </svg></button>
+                    <button class="round next" aria-label="Next project"><svg>
+                            <use href="#chev" />
+                        </svg></button>
+                    <div class="counter"><span id="num">01</span><span class="track"><i></i></span><span>03</span></div>
+                    <button class="motion" aria-label="Pause animations"><svg>
+                            <use href="#pause" />
+                        </svg></button>
+                </div>
+                <a class="scroll" href="#projects">Scroll to explore<span></span></a>
+                <button class="featured" data-project="0"><span><b>The Horizon House</b><small><svg>
+                                <use href="#pin" />
+                            </svg><span id="location">Alibaug, Maharashtra</span></small></span><img
+                        src="assets/detail0.webp" alt=""></button>
+            </div>
+        </section>
+        <section id="projects" class="section">
+            <div class="lead reveal">
+                <div>
+                    <p class="kicker">Portfolio</p>
+                    <h2>Selected homes</h2>
+                </div>
+                <p>Three landscapes, three ways to live. Step inside each home to see how its surroundings shaped the
+                    build.</p>
+            </div>
+            <div id="collection"></div>
+        </section>
+        <section class="section studio" id="studio">
+            <figure class="reveal"><img loading="lazy" src="assets/detail3.webp"
+                    alt="Hands placing a miniature tree in a wooden architectural model"></figure>
+            <div class="reveal">
+                <p class="kicker">About Arven</p>
+                <h2>One team, from drawing to doorstep.</h2>
+                <p>We're a design and build practice based in Mumbai. Our architects, engineers and craftspeople work
+                    together on private homes, from the ground beneath the foundations to the timber on the ceiling.</p>
+                <p>We start by walking the site with you. Where does the sun fall over breakfast? Which tree should the
+                    bedroom face? Those decisions shape the plans we take to site.</p>
+                <button class="outline" data-enquire>Start a Project</button>
+            </div>
+        </section>
+        <div class="ribbon" aria-hidden="true"></div>
+        <section class="section process" id="process">
+            <div class="reveal">
+                <p class="kicker">Our process</p>
+                <h2>How we build</h2>
+            </div>
+            <div class="steps reveal">
+                <details open>
+                    <summary>Site & brief</summary>
+                    <p>We map views, slopes, access and the path of the sun. Together we set a budget, write a room list
+                        and identify which local approvals your plot needs.</p>
+                </details>
+                <details>
+                    <summary>Architecture & interiors</summary>
+                    <p>We sketch options for the layout and test them in a scale model. Floor plans, lighting studies
+                        and material samples help you choose a direction before we price the work.</p>
+                </details>
+                <details>
+                    <summary>Construction</summary>
+                    <p>After approvals, we coordinate trades against an agreed schedule. We review structure, services
+                        and finishes on site, and share progress photographs and cost updates with you.</p>
+                </details>
+                <details>
+                    <summary>Handover & care</summary>
+                    <p>We walk through every room with you, test fittings and resolve outstanding work. You receive the
+                        final drawings, product warranties and a care guide for the home.</p>
+                </details>
+            </div>
+        </section>
+        <section class="contact">
+            <div class="reveal">
+                <h2>What’s your vision?</h2><button class="solid" data-enquire>Plan Your Home</button>
+            </div>
+        </section>
+    </main>
+    <footer><a class="brand" aria-label="Arven Builders home" href="#home"><img loading="lazy" src="assets/mark.svg"
+                alt=""><span>ARVEN<small>BUILDERS</small></span></a>
+        <p>Arven Builders &copy; 2026 · Concept portfolio</p><a href="#home">Back to top</a>
+    </footer>
+    <dialog id="film" aria-label="Arven Builders showreel"><button class="close round" aria-label="Close showreel"><svg>
+                <use href="#x" />
+            </svg></button><video src="assets/arven.mp4" controls playsinline preload="none" poster="assets/home0.webp"
+            aria-label="A journey through three homes with instrumental music"></video></dialog>
+    <dialog id="house" aria-labelledby="house-title"><button class="close round" aria-label="Close project"><svg>
+                <use href="#x" />
+            </svg></button>
+        <article></article>
+    </dialog>
+    <dialog id="enquiry" aria-labelledby="enquire-title">
+        <button class="close round" aria-label="Close enquiry"><svg>
+                <use href="#x" />
+            </svg></button>
+        <div class="pad">
+            <p class="kicker">Project enquiry</p>
+            <h2 id="enquire-title">Plan your home</h2>
+            <form>
+                <label>Your name<input required maxlength="80" name="name" autocomplete="name" placeholder="Full name"
+                        pattern=".*\S.*"></label>
+                <label>Project location<input required maxlength="110" name="city" placeholder="City or region"
+                        pattern=".*\S.*"></label>
+                <label>Inspiration<select name="home">
+                        <option>A custom home</option>
+                        <option>The Horizon House</option>
+                        <option>Casa Palma</option>
+                        <option>Pinecrest Lodge</option>
+                    </select></label>
+                <label>What do you have in mind?<textarea name="note" rows="3" maxlength="1200"
+                        placeholder="Plot size, rooms, budget or timeline"></textarea></label>
+                <p class="hint">Create a brief to share with your builder. This demo keeps your details on this device.
+                </p>
+                <button class="solid dark" type="submit">Create Brief</button>
+            </form>
+            <div class="result" hidden>
+                <p>Review your brief, then download or share it. Nothing has been sent yet.</p>
+                <pre></pre>
+                <div class="actions"><a class="solid dark" id="download" download="Arven-Project-Brief.txt">Download
+                        Brief</a><button id="share" hidden>Share</button><button id="edit">Edit</button></div>
+                <p role="status"></p>
+            </div>
+        </div>
+    </dialog>
+</body>
+
+</html>
